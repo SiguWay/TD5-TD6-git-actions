@@ -12,3 +12,9 @@ jobs:
       - uses: actions/checkout@v6
       - name: Afficher les fichiers
         run: ls
+      - name: Installation composer
+        run: composer install
+      - name: Installation PHPCS
+        run: composer global require "squizlabs/php_codesniffer=*"
+      - name: Verification PHPCS
+        run: ./vendor/bin/phpcs src/MesDates.php
