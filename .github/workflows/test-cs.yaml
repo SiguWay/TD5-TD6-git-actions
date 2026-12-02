@@ -9,5 +9,6 @@ jobs:
   afficher-fichiers:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v6
       - name: Afficher les fichiers
         run: ls
