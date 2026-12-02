@@ -15,7 +15,7 @@ jobs:
           for dir in site img src css js; do
             [ -d "$dir" ] || exit 1
           done
-      - name: Verifier les extensions
+      - name: Verifier les extensions des fichiers
         run: |
           [ -z "$(find site -type f ! \( -name '*.html' -o -name '*.php' \))" ] || exit 1
           [ -z "$(find img -type f ! \( -name '*.png' -o -name '*.jpg' \))" ] || exit 1
